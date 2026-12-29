@@ -253,6 +253,13 @@ def main():
     # ---- dynamic CSS + structured data + ticker into the homepage ----
     if 'id="nbs-dyn"' not in doc:
         doc = doc.replace("</head>", DYN_CSS + "</head>", 1)
+    events_ld = [{"@type": "SportsEvent", "@id": base + "/classics/" + c["key"] + ".html",
+                  "name": c["name"], "sport": "American Football",
+                  "description": c["note"],
+                  "location": {"@type": "Place", "name": c["home"]},
+                  "startDate": c["first"],
+                  "organizer": {"@type": "Organization", "name": "newBWS Sports", "url": base + "/"}}
+                 for c in classics]
     classics_ld = {"@type": "ItemList", "name": "The Classics",
                    "itemListElement": [{"@type": "ListItem", "position": i + 1,
                                         "item": {"@type": "SportsEvent", "name": c["name"],
@@ -274,7 +281,7 @@ def main():
             {"@type": "WebSite", "name": "newBWS Sports", "url": base + "/",
              "publisher": {"@type": "Organization", "name": "newBWS Sports"}},
             classics_ld,
-        ],
+        ] + events_ld,
     }
     if '"WebSite"' not in doc:
         doc = doc.replace("</head>", f'<script type="application/ld+json">{json.dumps(org_ld)}</script>\n</head>', 1)
