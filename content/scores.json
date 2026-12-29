@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:42:23.470689+00:00",
+ "generated_at": "2026-12-29T19:43:09.521754+00:00",
  "results": [
   {
    "home": "Texas Tech",
@@ -22,20 +22,20 @@
    "completed": true
   },
   {
-   "home": "Grambling",
-   "away": "College Of Biblical Studies",
-   "home_points": 77,
-   "away_points": 70,
+   "home": "Southern",
+   "away": "Southern-New Orleans",
+   "home_points": 89,
+   "away_points": 67,
    "date": "2026-12-28T20:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
    "completed": true
   },
   {
-   "home": "Southern",
-   "away": "Southern-New Orleans",
-   "home_points": 89,
-   "away_points": 67,
+   "home": "Grambling",
+   "away": "College Of Biblical Studies",
+   "home_points": 77,
+   "away_points": 70,
    "date": "2026-12-28T20:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
@@ -112,10 +112,10 @@
    "completed": true
   },
   {
-   "home": "Alabama State",
-   "away": "Prairie View A&M",
-   "home_points": 10,
-   "away_points": 45,
+   "home": "Alcorn State",
+   "away": "Jackson State",
+   "home_points": 40,
+   "away_points": 54,
    "date": "2026-11-21T20:00:00.000Z",
    "note": "SWAC football",
    "sport": "football",
@@ -144,16 +144,6 @@
    "completed": false
   },
   {
-   "home": "Rutgers",
-   "away": "Delaware State",
-   "home_points": 0,
-   "away_points": 0,
-   "date": "2026-12-29T23:00:00.000Z",
-   "note": "MEAC basketball",
-   "sport": "basketball",
-   "completed": false
-  },
-  {
    "home": "South Carolina",
    "away": "South Carolina State",
    "home_points": 0,
@@ -166,6 +156,16 @@
   {
    "home": "UMBC",
    "away": "Coppin State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-29T23:00:00.000Z",
+   "note": "MEAC basketball",
+   "sport": "basketball",
+   "completed": false
+  },
+  {
+   "home": "Rutgers",
+   "away": "Delaware State",
    "home_points": 0,
    "away_points": 0,
    "date": "2026-12-29T23:00:00.000Z",
