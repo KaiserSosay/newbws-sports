@@ -1,0 +1,56 @@
+[
+ {
+  "key": "bayou",
+  "name": "Bayou Classic",
+  "matchup": "Grambling State vs. Southern",
+  "note": "One weekend takes over New Orleans: the game, the parade, and the Battle of the Bands the night before, when the Human Jukebox and the World Famed Tiger Marching Band settle their own score.",
+  "first": "1974",
+  "home": "Caesars Superdome, New Orleans",
+  "when": "Thanksgiving weekend"
+ },
+ {
+  "key": "magic",
+  "name": "Magic City Classic",
+  "matchup": "Alabama A&M vs. Alabama State",
+  "note": "Billed as the largest HBCU classic in the country, and the week around it plays like a state holiday: parade, concerts, and two fan bases that split Alabama households down the middle.",
+  "first": "1924",
+  "home": "Legion Field, Birmingham",
+  "when": "Late October"
+ },
+ {
+  "key": "florida",
+  "name": "Florida Classic",
+  "matchup": "Florida A&M vs. Bethune-Cookman",
+  "note": "The Rattlers and the Wildcats have settled Florida bragging rights since 1978. Orlando has hosted since 1997, and the Battle of the Bands on Friday night draws its own crowd.",
+  "first": "1978",
+  "home": "Camping World Stadium, Orlando",
+  "when": "November"
+ },
+ {
+  "key": "orange",
+  "name": "Orange Blossom Classic",
+  "matchup": "A rotating HBCU showcase matchup",
+  "note": "Born in 1933, when Florida A&M faced Howard in one of the first great Black college postseason games. Dormant for decades, revived in 2021, and back on the calendar in Miami.",
+  "first": "1933",
+  "home": "Hard Rock Stadium, Miami Gardens",
+  "when": "Labor Day weekend"
+ },
+ {
+  "key": "turkey",
+  "name": "Turkey Day Classic",
+  "matchup": "Alabama State vs. Tuskegee",
+  "note": "One of the oldest classics in Black college football, played on Thanksgiving Day in Montgomery since 1924. Dinner waits until after the game. That is the rule.",
+  "first": "1924",
+  "home": "Montgomery, Alabama",
+  "when": "Thanksgiving Day"
+ },
+ {
+  "key": "celebration",
+  "name": "Celebration Bowl",
+  "matchup": "MEAC champion vs. SWAC champion",
+  "note": "The HBCU national championship game, played in Atlanta since 2015. Win your conference, then win this, and the banner reads national champions.",
+  "first": "2015",
+  "home": "Mercedes-Benz Stadium, Atlanta",
+  "when": "Mid December"
+ }
+]
