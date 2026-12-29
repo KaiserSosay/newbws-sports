@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.hbcusports.net/sitemap.xml
+Sitemap: https://www.hbcusports.net/news-sitemap.xml
