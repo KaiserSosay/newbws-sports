@@ -363,6 +363,7 @@ def main():
     try:
         with open(os.path.join(SITE, "templates", "default", "template.html"), encoding="utf-8") as f:
             hdoc = f.read()
+        hdoc = hdoc.replace("{{site.heritage_title}}", esc(site.get("heritage_title", site.get("title", ""))))
         hdoc = hdoc.replace("{{site.title}}", esc(site.get("title", "")))
         hdoc = hdoc.replace("{{site.description}}", esc(site.get("description", "")))
         hdoc = hdoc.replace("{{site.base_url}}", base)
