@@ -555,6 +555,32 @@ def main():
     with open(os.path.join(SITE, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\nSitemap: {base}/news-sitemap.xml\n")
 
+    # Analytics: one GTM container across the family (site.json "gtm_id").
+    gtm_id = site.get("gtm_id")
+    if gtm_id:
+        gtm_head = ("<!-- Google Tag Manager -->\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n"
+                    "new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n"
+                    "j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n"
+                    "'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n"
+                    "})(window,document,'script','dataLayer','" + gtm_id + "');</script>\n<!-- End Google Tag Manager -->")
+        gtm_body = ('<!-- Google Tag Manager (noscript) -->\n<noscript><iframe src="https://www.googletagmanager.com/ns.html?id='
+                    + gtm_id + '"\nheight="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>\n<!-- End Google Tag Manager (noscript) -->')
+        for root, dirs, files in os.walk(SITE):
+            if "templates" in root.split(os.sep):
+                continue
+            for fn in files:
+                if not fn.endswith(".html"):
+                    continue
+                fp = os.path.join(root, fn)
+                doc = open(fp, encoding="utf-8").read()
+                if gtm_id in doc:
+                    continue
+                doc = doc.replace("<head>", "<head>\n" + gtm_head, 1)
+                mb = re.search(r"<body[^>]*>", doc)
+                if mb:
+                    doc = doc[:mb.end()] + "\n" + gtm_body + doc[mb.end():]
+                open(fp, "w", encoding="utf-8").write(doc)
+
     print(json.dumps({"built": True, "builder": "v4", "template": tpl_name, "classics": len(classics),
                       "pros": len(pros), "briefs": len(briefs), "wire": len(wire),
                       "scoreboard": bool(scores)}))
