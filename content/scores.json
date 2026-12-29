@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:42:26.755612+00:00",
+ "generated_at": "2026-12-29T12:56:29.469343+00:00",
  "results": [
   {
    "home": "Texas Tech",
@@ -112,10 +112,10 @@
    "completed": true
   },
   {
-   "home": "Alabama State",
-   "away": "Prairie View A&M",
-   "home_points": 10,
-   "away_points": 45,
+   "home": "Alcorn State",
+   "away": "Jackson State",
+   "home_points": 40,
+   "away_points": 54,
    "date": "2026-11-21T20:00:00.000Z",
    "note": "SWAC football",
    "sport": "football",
@@ -154,8 +154,8 @@
    "completed": false
   },
   {
-   "home": "UMBC",
-   "away": "Coppin State",
+   "home": "Rutgers",
+   "away": "Delaware State",
    "home_points": 0,
    "away_points": 0,
    "date": "2026-12-29T23:00:00.000Z",
@@ -164,8 +164,8 @@
    "completed": false
   },
   {
-   "home": "Rutgers",
-   "away": "Delaware State",
+   "home": "UMBC",
+   "away": "Coppin State",
    "home_points": 0,
    "away_points": 0,
    "date": "2026-12-29T23:00:00.000Z",
@@ -194,8 +194,8 @@
    "completed": false
   },
   {
-   "home": "Vanderbilt",
-   "away": "Alcorn State",
+   "home": "Texas A&M",
+   "away": "Prairie View A&M",
    "home_points": 0,
    "away_points": 0,
    "date": "2026-12-30T01:00:00.000Z",
@@ -204,8 +204,8 @@
    "completed": false
   },
   {
-   "home": "Texas A&M",
-   "away": "Prairie View A&M",
+   "home": "Vanderbilt",
+   "away": "Alcorn State",
    "home_points": 0,
    "away_points": 0,
    "date": "2026-12-30T01:00:00.000Z",
