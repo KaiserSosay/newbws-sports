@@ -2,8 +2,9 @@
 """Gatekeeper for the server-side newsroom workflow.
 Decides whether the scores refresh and/or the newsroom pull are due.
 Zero API calls: reads .automation/state.json and content/scores.json.
-Scores are due every 3 hours, and every check during a game's finishing
-window (tipoff/kickoff through 3.5 hours after). News is due every 2 hours.
+Scores are due every 3 hours, and during a game's finishing
+window (tipoff/kickoff through 3.5 hours after), at most every 30 minutes.
+News is due every 2 hours.
 Usage: decide.py          prints JSON and writes $GITHUB_OUTPUT when set
        decide.py --stamp  stamps state for steps that ran (STAMP_SCORES / STAMP_NEWS env)
 """
@@ -44,7 +45,7 @@ def main():
     force = os.environ.get("FORCE") == "true"
     run_news = force or (now.timestamp() - float(st.get("last_news", 0)) >= NEWS_EVERY)
     run_scores = force or (now.timestamp() - float(st.get("last_scores", 0)) >= SCORES_EVERY)
-    if not run_scores:
+    if not run_scores and now.timestamp() - float(st.get("last_scores", 0)) >= 1800:
         for g in load(SCORES, {}).get("upcoming", []):
             dt = parse(g.get("date"))
             if dt and dt <= now <= dt + timedelta(hours=3.5):
