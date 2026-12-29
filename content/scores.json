@@ -1,0 +1,187 @@
+{
+ "generated_at": "2026-12-29T09:43:05.976844+00:00",
+ "results": [
+  {
+   "home": "Texas Tech",
+   "away": "Mississippi Valley State",
+   "home_points": 93,
+   "away_points": 55,
+   "date": "2026-12-29T00:30:00.000Z",
+   "note": "SWAC basketball",
+   "completed": true
+  },
+  {
+   "home": "Ole Miss",
+   "away": "Jackson State",
+   "home_points": 94,
+   "away_points": 49,
+   "date": "2026-12-29T00:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": true
+  },
+  {
+   "home": "Grambling",
+   "away": "College Of Biblical Studies",
+   "home_points": 77,
+   "away_points": 70,
+   "date": "2026-12-28T20:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": true
+  },
+  {
+   "home": "Southern",
+   "away": "Southern-New Orleans",
+   "home_points": 89,
+   "away_points": 67,
+   "date": "2026-12-28T20:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": true
+  },
+  {
+   "home": "North Carolina Central",
+   "away": "Truett-McConnell",
+   "home_points": 98,
+   "away_points": 65,
+   "date": "2026-12-28T19:00:00.000Z",
+   "note": "MEAC basketball",
+   "completed": true
+  },
+  {
+   "home": "Hawai'i",
+   "away": "Alabama State",
+   "home_points": 79,
+   "away_points": 67,
+   "date": "2026-12-23T04:59:00.000Z",
+   "note": "SWAC basketball",
+   "completed": true
+  },
+  {
+   "home": "VCU",
+   "away": "Morgan State",
+   "home_points": 100,
+   "away_points": 71,
+   "date": "2026-12-23T00:00:00.000Z",
+   "note": "MEAC basketball",
+   "completed": true
+  },
+  {
+   "home": "Florida State",
+   "away": "Bethune-Cookman",
+   "home_points": 76,
+   "away_points": 73,
+   "date": "2026-12-22T23:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": true
+  },
+  {
+   "home": "Drexel",
+   "away": "Norfolk State",
+   "home_points": 77,
+   "away_points": 73,
+   "date": "2026-12-22T23:00:00.000Z",
+   "note": "MEAC basketball",
+   "completed": true
+  },
+  {
+   "home": "Ohio State",
+   "away": "Mississippi Valley State",
+   "home_points": 74,
+   "away_points": 55,
+   "date": "2026-12-22T21:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": true
+  }
+ ],
+ "upcoming": [
+  {
+   "home": "Cincinnati",
+   "away": "Bethune-Cookman",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-29T22:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": false
+  },
+  {
+   "home": "Texas Southern",
+   "away": "Texas A&M-San Antonio",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-29T22:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": false
+  },
+  {
+   "home": "Rutgers",
+   "away": "Delaware State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-29T23:00:00.000Z",
+   "note": "MEAC basketball",
+   "completed": false
+  },
+  {
+   "home": "South Carolina",
+   "away": "South Carolina State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-29T23:00:00.000Z",
+   "note": "MEAC basketball",
+   "completed": false
+  },
+  {
+   "home": "UMBC",
+   "away": "Coppin State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-29T23:00:00.000Z",
+   "note": "MEAC basketball",
+   "completed": false
+  },
+  {
+   "home": "Baylor",
+   "away": "Mississippi Valley State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-30T00:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": false
+  },
+  {
+   "home": "Tennessee",
+   "away": "Norfolk State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-30T00:00:00.000Z",
+   "note": "MEAC basketball",
+   "completed": false
+  },
+  {
+   "home": "Texas A&M",
+   "away": "Prairie View A&M",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-30T01:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": false
+  },
+  {
+   "home": "Vanderbilt",
+   "away": "Alcorn State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-30T01:00:00.000Z",
+   "note": "SWAC basketball",
+   "completed": false
+  },
+  {
+   "home": "Auburn",
+   "away": "Morgan State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-30T01:30:00.000Z",
+   "note": "MEAC basketball",
+   "completed": false
+  }
+ ]
+}
