@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{site.title}}</title>
+<meta name="description" content="{{site.description}}">
+<meta property="og:site_name" content="newBWS Sports">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{site.title}}">
+<meta property="og:description" content="{{site.description}}">
+<style>
+body{margin:0;background:#f7f6f1;font-family:Georgia,serif}
+.gd-mast{background:#10140f;color:#f7f6f1;padding:16px 0 13px}
+.gd-mast-in{max-width:1060px;margin:0 auto;padding:0 18px;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.gd-brand{font:700 27px Georgia,serif;color:#fff;text-decoration:none}
+.gd-brand span{color:#f2ac14}
+.gd-nav a{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.1em;color:#f7f6f1;text-decoration:none;margin-left:18px;text-transform:uppercase}
+.gd-nav a:hover{color:#f2ac14}
+.gd-dateline{max-width:1060px;margin:0 auto;padding:8px 18px 0;font:12.5px Arial,Helvetica,sans-serif;color:#5a6055}
+.gd-foot{max-width:1060px;margin:0 auto;padding:26px 18px 44px;border-top:3px solid #10140f;margin-top:34px}
+.gd-foot a{color:#8a6d1f}
+</style>
+</head><body>
+<header class="gd-mast"><div class="gd-mast-in">
+<a class="gd-brand" href="/">newBWS <span>Sports</span></a>
+<nav class="gd-nav"><a href="#scoreboard">Scores</a><a href="#newsroom">News</a><a href="/classics/">Classics</a><a href="/pros.html">Road to the Pros</a><a href="/news/">Archive</a><a href="/heritage.html">Heritage</a></nav>
+</div></header>
+<div class="gd-dateline">HBCU sports: scores, schedules, and news from the official sources, with the permanent archive underneath.</div>
+<div class="nbs-find"><div class="nbs-find-in">
+<input id="teamSearch" type="search" placeholder="Find your team: try Jackson State, FAMU, Howard..." aria-label="Find your team">
+<button class="nbs-fchip on" data-f="">All</button>
+<button class="nbs-fchip" data-f="swac">SWAC</button>
+<button class="nbs-fchip" data-f="meac">MEAC</button>
+<button class="nbs-fchip" data-f="football">Football</button>
+<button class="nbs-fchip" data-f="basketball">Basketball</button>
+</div></div>
+<!-- SCOREBOARD:START --><!-- SCOREBOARD:END -->
+<!-- NEWSROOM:START --><!-- NEWSROOM:END -->
+<section class="nbs-wrap nbs-sec">
+<div class="nbs-sec-head"><h2>The Archive</h2><span class="k">Kept like it matters</span></div>
+<div class="nbs-doors">
+<a class="nbs-door" href="/classics/"><span class="k">The games</span><h3>The Classics</h3><p>Bayou, Magic City, Florida, Orange Blossom, Celebration, Turkey Day: matchups, first played, venues, kept straight.</p></a>
+<a class="nbs-door" href="/pros.html"><span class="k">The ledger</span><h3>Road to the Pros</h3><p>The players who went from HBCU programs to the pros, kept as a permanent record.</p></a>
+<a class="nbs-door" href="/reference.html"><span class="k">The record</span><h3>Sources and Citations</h3><p>How the archive is built, where facts come from, how corrections work, and how to cite a page.</p></a>
+<a class="nbs-door" href="/heritage.html"><span class="k">Since 2001</span><h3>Our Story</h3><p>This address carried HBCU sports in 2001, designed by Siete7, and ran under NetNoir. The long story lives here.</p></a>
+</div>
+</section>
+<footer class="gd-foot">
+<p><strong>newBWS Sports</strong> is a newBWS property, published by NetAesthetics LLC. Scores from CollegeFootballData; news from the official conferences and schools. <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/reference.html">The Archive</a> · <a href="/feed.xml">RSS</a></p>
+</footer>
+<script>
+(function(){
+  var q = document.getElementById('teamSearch'), tag = '';
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.nbs-fchip'));
+  function apply(){
+    var s = (q.value || '').toLowerCase().trim();
+    var anyVisible = false;
+    document.querySelectorAll('[data-search]').forEach(function(el){
+      var okS = !s || (el.getAttribute('data-search') || '').indexOf(s) >= 0;
+      var okT = !tag || (el.getAttribute('data-tags') || '').split(' ').indexOf(tag) >= 0;
+      var show = okS && okT;
+      el.style.display = show ? '' : 'none';
+      if (show && el.classList.contains('nbs-game')) anyVisible = true;
+    });
+    document.querySelectorAll('[data-nores]').forEach(function(el){
+      el.style.display = (s || tag) && !anyVisible ? 'block' : 'none';
+    });
+  }
+  q.addEventListener('input', apply);
+  chips.forEach(function(c){ c.addEventListener('click', function(){
+    chips.forEach(function(x){ x.classList.remove('on'); });
+    c.classList.add('on'); tag = c.getAttribute('data-f') || ''; apply();
+  }); });
+})();
+</script>
+</body></html>

@@ -3,5 +3,6 @@
  "description": "newBWS Sports is the home being built for HBCU sports: a permanent archive of the schools, the classics, the championships, the bands, and the players who went from HBCU programs to the pros. At hbcusports.net.",
  "hero_h1": "HBCU sports, kept like it matters.",
  "brand": "newBWS Sports",
- "base_url": "https://www.hbcusports.net"
+ "base_url": "https://www.hbcusports.net",
+ "template": "gameday"
 }

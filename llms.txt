@@ -9,6 +9,7 @@
 - Road to the Pros ledger: https://www.hbcusports.net/pros.html
 - How the archive works, sources, corrections, citing: https://www.hbcusports.net/reference.html
 - About: https://www.hbcusports.net/about.html
+- Heritage: the address's story since 2001, and the long-form archive page: https://www.hbcusports.net/heritage.html
 - RSS feed: https://www.hbcusports.net/feed.xml
 - Sitemap: https://www.hbcusports.net/sitemap.xml
 
