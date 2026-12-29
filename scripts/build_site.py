@@ -255,8 +255,11 @@ def main():
         doc = doc.replace("</head>", DYN_CSS + "</head>", 1)
     classics_ld = {"@type": "ItemList", "name": "The Classics",
                    "itemListElement": [{"@type": "ListItem", "position": i + 1,
-                                        "name": c["name"],
-                                        "url": base + "/classics/" + c["key"] + ".html"}
+                                        "item": {"@type": "SportsEvent", "name": c["name"],
+                                                 "url": base + "/classics/" + c["key"] + ".html",
+                                                 "sport": "American Football",
+                                                 "location": {"@type": "Place", "name": c["home"]},
+                                                 "startDate": c["first"]}}
                                        for i, c in enumerate(classics)]}
     org_ld = {
         "@context": "https://schema.org",
@@ -416,8 +419,11 @@ def main():
     cidx += "</ul>"
     cidx_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "The Classics",
                "itemListElement": [{"@type": "ListItem", "position": i + 1,
-                                    "name": c["name"],
-                                    "url": base + "/classics/" + c["key"] + ".html"}
+                                    "item": {"@type": "SportsEvent", "name": c["name"],
+                                             "url": base + "/classics/" + c["key"] + ".html",
+                                             "sport": "American Football",
+                                             "location": {"@type": "Place", "name": c["home"]},
+                                             "startDate": c["first"]}}
                                    for i, c in enumerate(classics)]}
     with open(os.path.join(SITE, "classics", "index.html"), "w") as f:
         f.write(page_shell(site, base, "The Classics | newBWS Sports",
