@@ -11,7 +11,11 @@
 
 <style id="nbs-dyn">
 :root{--ink:#10140f;--gold:#f2ac14;--gold2:#b97a05;--cream:#f7f6f1;--mut:#8a8f84}
-.nbs-wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.nbs-wrap{max-width:1060px;margin:0 auto;padding:0 18px;box-sizing:border-box}
+.nbs-find-in,.nbs-page{box-sizing:border-box}
+.nbs-sec{content-visibility:auto;contain-intrinsic-size:auto 620px}
+.nbs-expand{display:block;margin:14px auto 4px;background:#fff;border:2px solid #10140f;color:#10140f;border-radius:22px;padding:10px 22px;font:700 13px "Instrument Sans",Arial,sans-serif;cursor:pointer}
+.nbs-expand:hover{background:#10140f;color:#f2ac14}
 .nbs-ticker{background:#10140f;color:#f7f6f1;overflow:hidden;padding:9px 0}
 .nbs-mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
 .nbs-mq-track{display:inline-flex;white-space:nowrap;animation:nbsmq 55s linear infinite;will-change:transform}
