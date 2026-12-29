@@ -253,6 +253,11 @@ def main():
     # ---- dynamic CSS + structured data + ticker into the homepage ----
     if 'id="nbs-dyn"' not in doc:
         doc = doc.replace("</head>", DYN_CSS + "</head>", 1)
+    classics_ld = {"@type": "ItemList", "name": "The Classics",
+                   "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                        "name": c["name"],
+                                        "url": base + "/classics/" + c["key"] + ".html"}
+                                       for i, c in enumerate(classics)]}
     org_ld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -260,8 +265,12 @@ def main():
              "url": base + "/", "description": site.get("description", ""),
              "parentOrganization": {"@type": "Organization", "name": "NetAesthetics LLC"},
              "sameAs": ["https://www.newbws.com"]},
+            {"@type": "SportsOrganization", "name": "newBWS Sports",
+             "sport": ["American Football", "Basketball"], "url": base + "/",
+             "parentOrganization": {"@type": "Organization", "name": "NetAesthetics LLC"}},
             {"@type": "WebSite", "name": "newBWS Sports", "url": base + "/",
              "publisher": {"@type": "Organization", "name": "newBWS Sports"}},
+            classics_ld,
         ],
     }
     if '"WebSite"' not in doc:
@@ -405,10 +414,15 @@ def main():
         cidx += (f'<li><a href="/classics/{c["key"]}.html">{esc(c["name"])}</a><br>'
                  f'<small>{esc(c["matchup"])} · Since {esc(c["first"])} · {esc(c["home"])}</small></li>')
     cidx += "</ul>"
+    cidx_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "The Classics",
+               "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                    "name": c["name"],
+                                    "url": base + "/classics/" + c["key"] + ".html"}
+                                   for i, c in enumerate(classics)]}
     with open(os.path.join(SITE, "classics", "index.html"), "w") as f:
         f.write(page_shell(site, base, "The Classics | newBWS Sports",
                            "The HBCU football classics: matchups, first played, venues, and the stories around them, kept as a permanent sourced record.",
-                           cidx))
+                           cidx, f'<script type="application/ld+json">{json.dumps(cidx_ld)}</script>'))
     for c in classics:
         ev_ld = {"@context": "https://schema.org", "@type": "SportsEvent",
                  "name": c["name"], "sport": "American Football",
