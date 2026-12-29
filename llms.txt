@@ -1,0 +1,21 @@
+# newBWS Sports
+
+> newBWS Sports is the sports property of newBWS, published by NetAesthetics LLC at https://www.hbcusports.net. It keeps a permanent, sourced archive of HBCU sports (the classics, championships, schools, and the road to the pros) and runs a newsroom that publishes briefs from official school and conference sources. Scores cover SWAC and MEAC football and basketball via CollegeFootballData. Facts link to their sources; corrections follow the source of record. Published briefs are never removed and archive addresses are stable, so pages can be cited.
+
+## Key pages
+- Homepage: https://www.hbcusports.net/
+- Newsroom archive (every brief, permanent): https://www.hbcusports.net/news/
+- The Classics index: https://www.hbcusports.net/classics/
+- Road to the Pros ledger: https://www.hbcusports.net/pros.html
+- How the archive works, sources, corrections, citing: https://www.hbcusports.net/reference.html
+- About: https://www.hbcusports.net/about.html
+- RSS feed: https://www.hbcusports.net/feed.xml
+- Sitemap: https://www.hbcusports.net/sitemap.xml
+
+## Classics in the archive
+- Bayou Classic (Grambling State vs. Southern, since 1974, Caesars Superdome, New Orleans): https://www.hbcusports.net/classics/bayou.html
+- Magic City Classic (Alabama A&M vs. Alabama State, since 1924, Legion Field, Birmingham): https://www.hbcusports.net/classics/magic.html
+- Florida Classic (Florida A&M vs. Bethune-Cookman, since 1978, Camping World Stadium, Orlando): https://www.hbcusports.net/classics/florida.html
+- Orange Blossom Classic (A rotating HBCU showcase matchup, since 1933, Hard Rock Stadium, Miami Gardens): https://www.hbcusports.net/classics/orange.html
+- Turkey Day Classic (Alabama State vs. Tuskegee, since 1924, Montgomery, Alabama): https://www.hbcusports.net/classics/turkey.html
+- Celebration Bowl (MEAC champion vs. SWAC champion, since 2015, Mercedes-Benz Stadium, Atlanta): https://www.hbcusports.net/classics/celebration.html
