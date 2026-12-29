@@ -1,6 +1,14 @@
 {
- "generated_at": "2026-12-29T19:45:22.852081+00:00",
+ "generated_at": "2026-12-29T21:06:58.208091+00:00",
  "items": [
+  {
+   "title": "Lady Hornets Outplay Rust to Conclude Non-Conference Action",
+   "link": "https://bamastatesports.com/news/2026/12/29/womens-basketball-lady-hornets-outplay-rust-to-conclude-non-conference-action.aspx",
+   "source": "Alabama State",
+   "image": "https://bamastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/WBB2.jpg",
+   "ts": 1798575720.0,
+   "when": "Dec 29, 08:22 PM UTC"
+  },
   {
    "title": "Bulldogs Set to Battle SEC Foe, In-State Rival South Carolina in Nonconference Showdown",
    "link": "https://scsuathletics.com/news/2026/12/29/mens-basketball-bulldogs-set-to-battle-sec-foe-in-state-rival-south-carolina-in-nonconference-showdown.aspx",
@@ -184,14 +192,6 @@
    "image": "https://gojsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/SINGLE_GAME_TICKETS.png",
    "ts": 1798413360.0,
    "when": "Dec 27, 11:16 PM UTC"
-  },
-  {
-   "title": "NCCU Closes Out Calendar Year Against Truett McConnell",
-   "link": "https://nccueaglepride.com/news/2026/12/27/mens-basketball-nccu-closes-out-calendar-year-against-truett-mcconnell.aspx",
-   "source": "North Carolina Central",
-   "image": "https://nccueaglepride.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/26/20261213NCC_1035.jpg",
-   "ts": 1798413300.0,
-   "when": "Dec 27, 11:15 PM UTC"
   }
  ]
 }

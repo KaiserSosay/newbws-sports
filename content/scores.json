@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:43:09.521754+00:00",
+ "generated_at": "2026-12-29T21:06:47.597035+00:00",
  "results": [
   {
    "home": "Texas Tech",
@@ -112,10 +112,10 @@
    "completed": true
   },
   {
-   "home": "Alcorn State",
-   "away": "Jackson State",
-   "home_points": 40,
-   "away_points": 54,
+   "home": "Texas Southern",
+   "away": "Arkansas-Pine Bluff",
+   "home_points": 17,
+   "away_points": 42,
    "date": "2026-11-21T20:00:00.000Z",
    "note": "SWAC football",
    "sport": "football",
@@ -144,6 +144,16 @@
    "completed": false
   },
   {
+   "home": "Rutgers",
+   "away": "Delaware State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2026-12-29T23:00:00.000Z",
+   "note": "MEAC basketball",
+   "sport": "basketball",
+   "completed": false
+  },
+  {
    "home": "South Carolina",
    "away": "South Carolina State",
    "home_points": 0,
@@ -156,16 +166,6 @@
   {
    "home": "UMBC",
    "away": "Coppin State",
-   "home_points": 0,
-   "away_points": 0,
-   "date": "2026-12-29T23:00:00.000Z",
-   "note": "MEAC basketball",
-   "sport": "basketball",
-   "completed": false
-  },
-  {
-   "home": "Rutgers",
-   "away": "Delaware State",
    "home_points": 0,
    "away_points": 0,
    "date": "2026-12-29T23:00:00.000Z",
