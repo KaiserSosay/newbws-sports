@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{site.title}}</title>
+<meta name="description" content="{{site.description}}">
+<meta property="og:site_name" content="newBWS Sports">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{site.title}}">
+<meta property="og:description" content="{{site.description}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700;800&family=Instrument+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f7f6f1;font-family:"Instrument Sans","Helvetica Neue",Arial,sans-serif;color:#10140f}
+.sd-mast{background:#10140f;color:#f7f6f1;padding:20px 0 16px}
+.sd-mast-in{max-width:1060px;margin:0 auto;padding:0 18px;display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.sd-brand{font-family:"Saira",Arial,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,6vw,44px);line-height:.9;color:#fff;text-decoration:none;letter-spacing:.005em}
+.sd-brand span{color:#f2ac14}
+.sd-nav a{font:700 12px "Instrument Sans",Arial,sans-serif;letter-spacing:.11em;color:#f7f6f1;text-decoration:none;margin-left:18px;text-transform:uppercase}
+.sd-nav a:hover{color:#f2ac14}
+.sd-date{max-width:1060px;margin:0 auto;padding:10px 18px 0;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;color:#5a6055;text-transform:uppercase}
+.sd-rows{border-top:3px solid #10140f}
+.sd-row{display:flex;align-items:baseline;gap:18px;padding:20px 4px;border-bottom:1px solid #ddd8c4;text-decoration:none;color:#10140f}
+.sd-row:hover{background:#fff}
+.sd-row .no{font:600 13px "IBM Plex Mono",monospace;color:#b97a05;flex:none}
+.sd-row h3{font-family:"Saira",Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(21px,3.6vw,30px);margin:0;line-height:1}
+.sd-row p{margin:4px 0 0;font-size:14px;line-height:1.5;color:#3c413a;max-width:560px}
+.sd-row .arr{margin-left:auto;font-family:"Saira",Arial,sans-serif;font-size:24px;color:#b97a05;flex:none}
+.sd-foot{max-width:1060px;margin:0 auto;padding:26px 18px 44px;border-top:3px solid #10140f;margin-top:36px;font-size:14px;line-height:1.6}
+.sd-foot a{color:#8a6d1f}
+</style>
+</head><body>
+<header class="sd-mast"><div class="sd-mast-in">
+<a class="sd-brand" href="/">newBWS <span>Sports</span></a>
+<nav class="sd-nav"><a href="#scoreboard">Scores</a><a href="#newsroom">News</a><a href="/classics/">Classics</a><a href="/pros.html">Pros</a><a href="/news/">Archive</a><a href="/heritage.html">Heritage</a></nav>
+</div></header>
+<div class="sd-date">HBCU sports · Scores, schedules and news from the official sources · The archive underneath</div>
+<div class="nbs-find"><div class="nbs-find-in">
+<input id="teamSearch" type="search" placeholder="Find your team: try Jackson State, FAMU, Howard..." aria-label="Find your team">
+<button class="nbs-fchip on" data-f="">All</button>
+<button class="nbs-fchip" data-f="swac">SWAC</button>
+<button class="nbs-fchip" data-f="meac">MEAC</button>
+<button class="nbs-fchip" data-f="football">Football</button>
+<button class="nbs-fchip" data-f="basketball">Basketball</button>
+</div></div>
+<!-- SCOREBOARD:START --><!-- SCOREBOARD:END -->
+<!-- NEWSROOM:START --><!-- NEWSROOM:END -->
+<section class="nbs-wrap nbs-sec rv">
+<div class="nbs-sec-head"><h2>The Archive</h2><span class="k">03 · Kept like it matters</span></div>
+<div class="sd-rows">
+<a class="sd-row" href="/classics/"><span class="no">01</span><span><h3>The Classics</h3><p>Bayou, Magic City, Florida, Orange Blossom, Celebration, Turkey Day: matchups, first played, venues, kept straight.</p></span><span class="arr">&rarr;</span></a>
+<a class="sd-row" href="/pros.html"><span class="no">02</span><span><h3>Road to the Pros</h3><p>The players who went from HBCU programs to the pros, kept as a permanent record.</p></span><span class="arr">&rarr;</span></a>
+<a class="sd-row" href="/reference.html"><span class="no">03</span><span><h3>Sources and Citations</h3><p>How the archive is built, where facts come from, how corrections work, and how to cite a page.</p></span><span class="arr">&rarr;</span></a>
+<a class="sd-row" href="/heritage.html"><span class="no">04</span><span><h3>Our Story, Since 2001</h3><p>This address carried HBCU sports in 2001, designed by Siete7, and ran under NetNoir. The long story lives here.</p></span><span class="arr">&rarr;</span></a>
+</div>
+</section>
+<footer class="sd-foot">
+<p><strong>newBWS Sports</strong> is a newBWS property, published by NetAesthetics LLC. Scores from CollegeFootballData; news and photographs from the official conferences and schools, credited at the source. <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/reference.html">The Archive</a> · <a href="/feed.xml">RSS</a></p>
+</footer>
+<script>
+(function(){
+  var q = document.getElementById('teamSearch'), tag = '';
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.nbs-fchip'));
+  function apply(){
+    var s = (q.value || '').toLowerCase().trim();
+    var anyVisible = false;
+    document.querySelectorAll('[data-search]').forEach(function(el){
+      var okS = !s || (el.getAttribute('data-search') || '').indexOf(s) >= 0;
+      var okT = !tag || (el.getAttribute('data-tags') || '').split(' ').indexOf(tag) >= 0;
+      var show = okS && okT;
+      el.style.display = show ? '' : 'none';
+      if (show && el.classList.contains('nbs-game')) anyVisible = true;
+    });
+    document.querySelectorAll('[data-nores]').forEach(function(el){
+      el.style.display = (s || tag) && !anyVisible ? 'block' : 'none';
+    });
+  }
+  q.addEventListener('input', apply);
+  chips.forEach(function(c){ c.addEventListener('click', function(){
+    chips.forEach(function(x){ x.classList.remove('on'); });
+    c.classList.add('on'); tag = c.getAttribute('data-f') || ''; apply();
+  }); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin: '0px 0px -6% 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body></html>
