@@ -14,12 +14,12 @@
 <style>
 body{margin:0;background:#f7f6f1;font-family:"Instrument Sans","Helvetica Neue",Arial,sans-serif;color:#10140f}
 .sd-mast{background:#10140f;color:#f7f6f1;padding:20px 0 16px}
-.sd-mast-in{max-width:1060px;margin:0 auto;padding:0 18px;display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.sd-mast-in{box-sizing:border-box;max-width:1060px;margin:0 auto;padding:0 18px;display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .sd-brand{font-family:"Saira",Arial,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,6vw,44px);line-height:.9;color:#fff;text-decoration:none;letter-spacing:.005em}
 .sd-brand span{color:#f2ac14}
 .sd-nav a{font:700 12px "Instrument Sans",Arial,sans-serif;letter-spacing:.11em;color:#f7f6f1;text-decoration:none;margin-left:18px;text-transform:uppercase}
 .sd-nav a:hover{color:#f2ac14}
-.sd-date{max-width:1060px;margin:0 auto;padding:10px 18px 0;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;color:#5a6055;text-transform:uppercase}
+.sd-date{box-sizing:border-box;max-width:1060px;margin:0 auto;padding:10px 18px 0;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;color:#5a6055;text-transform:uppercase}
 .sd-rows{border-top:3px solid #10140f}
 .sd-row{display:flex;align-items:baseline;gap:18px;padding:20px 4px;border-bottom:1px solid #ddd8c4;text-decoration:none;color:#10140f}
 .sd-row:hover{background:#fff}
@@ -27,7 +27,7 @@ body{margin:0;background:#f7f6f1;font-family:"Instrument Sans","Helvetica Neue",
 .sd-row h3{font-family:"Saira",Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(21px,3.6vw,30px);margin:0;line-height:1}
 .sd-row p{margin:4px 0 0;font-size:14px;line-height:1.5;color:#3c413a;max-width:560px}
 .sd-row .arr{margin-left:auto;font-family:"Saira",Arial,sans-serif;font-size:24px;color:#b97a05;flex:none}
-.sd-foot{max-width:1060px;margin:0 auto;padding:26px 18px 44px;border-top:3px solid #10140f;margin-top:36px;font-size:14px;line-height:1.6}
+.sd-foot{box-sizing:border-box;max-width:1060px;margin:0 auto;padding:26px 18px 44px;border-top:3px solid #10140f;margin-top:36px;font-size:14px;line-height:1.6}
 .sd-foot a{color:#8a6d1f}
 </style>
 </head><body>
@@ -72,10 +72,20 @@ body{margin:0;background:#f7f6f1;font-family:"Instrument Sans","Helvetica Neue",
       el.style.display = show ? '' : 'none';
       if (show && el.classList.contains('nbs-game')) anyVisible = true;
     });
+    if (s || tag) { document.querySelectorAll('.nbs-more-wrap').forEach(function(w){ w.removeAttribute('hidden'); }); }
     document.querySelectorAll('[data-nores]').forEach(function(el){
       el.style.display = (s || tag) && !anyVisible ? 'block' : 'none';
     });
   }
+  document.querySelectorAll('[data-more]').forEach(function(btn){
+    btn.setAttribute('data-txt', btn.textContent);
+    btn.addEventListener('click', function(){
+      var wrap = btn.previousElementSibling;
+      if (!wrap) return;
+      if (wrap.hasAttribute('hidden')) { wrap.removeAttribute('hidden'); btn.textContent = 'Show fewer'; }
+      else { wrap.setAttribute('hidden', ''); btn.textContent = btn.getAttribute('data-txt'); }
+    });
+  });
   q.addEventListener('input', apply);
   chips.forEach(function(c){ c.addEventListener('click', function(){
     chips.forEach(function(x){ x.classList.remove('on'); });
