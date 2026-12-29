@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    { "source": "/about", "destination": "/about.html", "permanent": true },
+    { "source": "/privacy", "destination": "/privacy.html", "permanent": true },
+    { "source": "/pros", "destination": "/pros.html", "permanent": true },
+    { "source": "/reference", "destination": "/reference.html", "permanent": true },
+    { "source": "/heritage", "destination": "/heritage.html", "permanent": true }
+  ]
+}
