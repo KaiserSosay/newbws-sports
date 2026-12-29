@@ -1,0 +1,73 @@
+name: newBWS Sports newsroom
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run scores and news now"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: newsroom
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: decide
+        env:
+          FORCE: ${{ inputs.force }}
+        run: python3 scripts/decide.py
+
+      - uses: actions/setup-python@v5
+        if: steps.decide.outputs.run_scores == 'true' || steps.decide.outputs.run_news == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Scores refresh
+        if: steps.decide.outputs.run_scores == 'true'
+        env:
+          CFBD_KEY: ${{ secrets.CFBD_KEY }}
+          SITE_DIR: "."
+        run: python3 scripts/scores_fetch.py
+
+      - name: Newsroom pull
+        if: steps.decide.outputs.run_news == 'true'
+        env:
+          SITE_DIR: "."
+          NEWSROOM_STATE: ".automation/newsroom-state.json"
+        run: python3 scripts/newsroom_build.py
+
+      - name: Rebuild after scores-only run
+        if: steps.decide.outputs.run_scores == 'true' && steps.decide.outputs.run_news != 'true'
+        env:
+          SITE_DIR: "."
+        run: python3 scripts/build_site.py
+
+      - name: IndexNow ping
+        if: steps.decide.outputs.run_scores == 'true' || steps.decide.outputs.run_news == 'true'
+        run: python3 scripts/indexnow_submit.py https://www.hbcusports.net/ https://www.hbcusports.net/news/
+
+      - name: Commit and push
+        if: steps.decide.outputs.run_scores == 'true' || steps.decide.outputs.run_news == 'true'
+        env:
+          STAMP_SCORES: ${{ steps.decide.outputs.run_scores }}
+          STAMP_NEWS: ${{ steps.decide.outputs.run_news }}
+        run: |
+          python3 scripts/decide.py --stamp
+          git config user.name "newBWS Sports automation"
+          git config user.email "automation@netaesthetics.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "Newsroom automation: scores and wire refresh"
+          git pull --rebase origin main || true
+          git push origin main
