@@ -231,6 +231,7 @@ def main():
 
     doc = doc.replace("{{site.title}}", esc(site.get("title", "")))
     doc = doc.replace("{{site.description}}", esc(site.get("description", "")))
+    doc = doc.replace("{{site.base_url}}", base)
 
     classics = load("classics.json", [])
     cobj = {c["key"]: {k: v for k, v in c.items() if k != "key"} for c in classics}
@@ -345,6 +346,7 @@ def main():
             hdoc = f.read()
         hdoc = hdoc.replace("{{site.title}}", esc(site.get("title", "")))
         hdoc = hdoc.replace("{{site.description}}", esc(site.get("description", "")))
+        hdoc = hdoc.replace("{{site.base_url}}", base)
         hdoc = hdoc.replace("/*__CLASSICS__*/{}", json.dumps(cobj, ensure_ascii=False))
         hdoc = hdoc.replace("<!--PROS_ROWS-->", rows)
         hdoc = re.sub(r"<!-- SCOREBOARD:START -->.*?<!-- SCOREBOARD:END -->", "<!-- SCOREBOARD:START --><!-- SCOREBOARD:END -->", hdoc, flags=re.S)
