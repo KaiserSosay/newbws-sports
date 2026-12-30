@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-30T09:14:00.316019+00:00",
+ "generated_at": "2026-12-30T15:43:36.862473+00:00",
  "items": [
+  {
+   "title": "Men\u2019s Basketball Meets Bowie State in New Year's Eve Matchup",
+   "link": "https://hubison.com/news/2026/12/30/mens-basketball-mens-basketball-meets-bowie-state-in-new-years-eve-matchup.aspx",
+   "source": "Howard",
+   "image": "https://hubison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/ACE01105_8vTb1.jpg",
+   "ts": 1798640220.0,
+   "when": "Dec 30, 02:17 PM UTC"
+  },
+  {
+   "title": "Morgan To Open MEAC Play At Home Against UMES For Baltimore Day",
+   "link": "https://morganstatebears.com/news/2026/12/30/womens-basketball-morgan-to-open-meac-play-at-home-against-umes-for-baltimore-day.aspx",
+   "source": "Morgan State",
+   "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/Morgan_State___ODU_12.28-9.jpeg",
+   "ts": 1798638300.0,
+   "when": "Dec 30, 01:45 PM UTC"
+  },
   {
    "title": "Parker, Taylor Lead Bulldogs in Road Setback at South Carolina",
    "link": "https://scsuathletics.com/news/2026/12/30/mens-basketball-parker-taylor-lead-bulldogs-in-road-setback-at-south-carolina.aspx",
@@ -176,22 +192,6 @@
    "image": "https://nsuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/8/27/89ECD17C-.jpg",
    "ts": 1798493160.0,
    "when": "Dec 28, 09:26 PM UTC"
-  },
-  {
-   "title": "Bowie State Men's Basketball Set for New Year's Eve Showdown at Howard",
-   "link": "https://bsubulldogs.com/news/2026/12/28/bowie-state-mens-basketball-set-for-new-years-eve-showdown-at-howard.aspx",
-   "source": "Bowie State",
-   "image": "https://bsubulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/Basketball_web__2_.png",
-   "ts": 1798492560.0,
-   "when": "Dec 28, 09:16 PM UTC"
-  },
-  {
-   "title": "Worley, Keels Earn MEAC Weekly Women's Basketball Honors",
-   "link": "https://nsuspartans.com/news/2026/12/28/worley-keels-earn-meac-weekly-womens-basketball-honors.aspx",
-   "source": "Norfolk State",
-   "image": "https://nsuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/NSU_WBB_vs_Ole_Miss_-_12.15.26_-__92_EUaCF.JPG",
-   "ts": 1798491600.0,
-   "when": "Dec 28, 09:00 PM UTC"
   }
  ]
 }
