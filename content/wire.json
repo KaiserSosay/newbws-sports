@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-31T19:00:25.161321+00:00",
+ "generated_at": "2026-12-31T23:45:07.499333+00:00",
  "items": [
+  {
+   "title": "Kamryn Grant Grabs Another SWAC Award",
+   "link": "https://famuathletics.com/news/2026/12/31/womens-basketball-kamryn-grant-grabs-another-swac-award.aspx",
+   "source": "Florida A&M",
+   "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/Grant_Layup_UFTL.jpg",
+   "ts": 1798756800.0,
+   "when": "Dec 31, 10:40 PM UTC"
+  },
+  {
+   "title": "Bulldogs Drop Exhibition Match versus Bison",
+   "link": "https://bsubulldogs.com/news/2026/12/31/mens-basketball-bulldogs-drop-exhibition-match-versus-bison.aspx",
+   "source": "Bowie State",
+   "image": "https://bsubulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/IMG_1456.jpeg",
+   "ts": 1798754400.0,
+   "when": "Dec 31, 10:00 PM UTC"
+  },
   {
    "title": "Road Back to the Top Starts at Home: Spartans Open MEAC Play Saturday",
    "link": "https://nsuspartans.com/news/2026/12/31/womens-basketball-road-back-to-the-top-starts-at-home-spartans-open-meac-play-saturday.aspx",
@@ -8,6 +24,30 @@
    "image": "https://nsuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/Womens_BB_Media_Day_-_10.19.26_-__3.JPG",
    "ts": 1798738860.0,
    "when": "Dec 31, 05:41 PM UTC"
+  },
+  {
+   "title": "SWAC Men\u2019s Basketball Weekly Awards: Dec. 31",
+   "link": "http://swac.org/news/2026/12/31/swac-mens-basketball-weekly-awards-dec-31.aspx",
+   "source": "SWAC",
+   "image": "https://swac.org/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/11/week_1website.jpg",
+   "ts": 1798736400.0,
+   "when": "Dec 31, 05:00 PM UTC"
+  },
+  {
+   "title": "Morgan State Wrestling Set to Compete at Southern Scuffle",
+   "link": "https://morganstatebears.com/news/2026/12/31/morgan-state-wrestling-set-to-compete-at-southern-scuffle.aspx",
+   "source": "Morgan State",
+   "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/mckenize.jpg",
+   "ts": 1798736400.0,
+   "when": "Dec 31, 05:00 PM UTC"
+  },
+  {
+   "title": "SWAC Women\u2019s Basketball Weekly Awards: Dec. 31",
+   "link": "http://swac.org/news/2026/12/31/swac-womens-basketball-weekly-awards-dec-31.aspx",
+   "source": "SWAC",
+   "image": "https://swac.org/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/11/week_1websitewbb.jpg",
+   "ts": 1798734600.0,
+   "when": "Dec 31, 04:30 PM UTC"
   },
   {
    "title": "SWAC Basketball Opener Highlights TSU Centennial Weekend Saturday Afternoon",
@@ -152,46 +192,6 @@
    "image": "https://tsusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DRW_4842.JPG",
    "ts": 1798599540.0,
    "when": "Dec 30, 02:59 AM UTC"
-  },
-  {
-   "title": "Women\u2019s Hoops Holds Off Cougars",
-   "link": "https://hubison.com/news/2026/12/29/womens-basketball-womens-hoops-holds-off-cougars.aspx",
-   "source": "Howard",
-   "image": "https://hubison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2025/12/31/DSC03449_eLgfT.jpg",
-   "ts": 1798593900.0,
-   "when": "Dec 30, 01:25 AM UTC"
-  },
-  {
-   "title": "B-CU Drops Nonconference Finale",
-   "link": "https://bcuathletics.com/news/2026/12/29/mens-basketball-b-cu-drops-nonconference-finale.aspx",
-   "source": "Bethune-Cookman",
-   "image": "https://bcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/RTG20261115-1123.jpg",
-   "ts": 1798589700.0,
-   "when": "Dec 30, 12:15 AM UTC"
-  },
-  {
-   "title": "GRAMBLING STATE ATHLETICS ANNOUNCES 2027 SWAC BASKETBALL GAME THEMES, TICKET SPECIALS AND COURTSIDE EXPERIENCES",
-   "link": "https://gsutigers.com/news/2026/12/29/general-grambling-state-athletics-announces-2027-swac-basketball-game-themes-ticket-specials-and-courtside-experiences.aspx",
-   "source": "Grambling State",
-   "image": "https://gsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/grambling-state-announces-story-slide.jpg",
-   "ts": 1798588620.0,
-   "when": "Dec 29, 11:57 PM UTC"
-  },
-  {
-   "title": "Women\u2019s Basketball Returns Home for Nonconference Test",
-   "link": "https://famuathletics.com/news/2026/12/29/womens-basketball-womens-basketball-returns-home-for-nonconference-test.aspx",
-   "source": "Florida A&M",
-   "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/Rhodes_Drive_Florida.jpg",
-   "ts": 1798579260.0,
-   "when": "Dec 29, 09:21 PM UTC"
-  },
-  {
-   "title": "Lady Hornets Outplay Rust to Conclude Non-Conference Action",
-   "link": "https://bamastatesports.com/news/2026/12/29/womens-basketball-lady-hornets-outplay-rust-to-conclude-non-conference-action.aspx",
-   "source": "Alabama State",
-   "image": "https://bamastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/WBB2.jpg",
-   "ts": 1798575720.0,
-   "when": "Dec 29, 08:22 PM UTC"
   }
  ]
 }
