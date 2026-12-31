@@ -10,7 +10,9 @@ official source. Briefs are written by the keeper agent into
 content/briefs.json (original words, facts from the official source).
 
 Usage: python3 newsroom_build.py
-Prints one JSON summary (feed status, wire, holds, build result).
+Prints one JSON summary (feed status, wire, hold count, build result).
+Held stories are reported as a count only, never titles or links:
+run logs for this repo are public.
 """
 import json, re, os, subprocess, sys, html, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -169,7 +171,7 @@ def main():
         "feeds_failed": {k: v for k, v in feed_status.items() if not v.startswith("ok")},
         "items_total": len(items), "wire_count": len(wire), "new_wire": len(new_items),
         "new_items": [{"title": i["title"], "source": i["source"], "link": i["link"]} for i in new_items[:10]],
-        "held_for_review": [{"title": h["title"], "source": h["source"], "link": h["link"]} for h in held],
+        "held_count": len(held),
         "build": build_summary,
     }, indent=1))
 
