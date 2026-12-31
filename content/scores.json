@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-31T17:42:56.858323+00:00",
+ "generated_at": "2026-12-31T23:46:04.737284+00:00",
  "results": [
+  {
+   "home": "Howard",
+   "away": "Bowie State",
+   "home_points": 100,
+   "away_points": 69,
+   "date": "2026-12-31T18:00:00.000Z",
+   "note": "MEAC basketball",
+   "sport": "basketball",
+   "completed": true
+  },
   {
    "home": "Alabama A&M",
    "away": "William Carey",
@@ -12,20 +22,20 @@
    "completed": true
   },
   {
-   "home": "Alabama State",
-   "away": "Talladega",
-   "home_points": 72,
-   "away_points": 70,
+   "home": "Florida A&M",
+   "away": "Thomas (GA)",
+   "home_points": 74,
+   "away_points": 84,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
    "completed": true
   },
   {
-   "home": "Florida A&M",
-   "away": "Thomas (GA)",
-   "home_points": 74,
-   "away_points": 84,
+   "home": "Alabama State",
+   "away": "Talladega",
+   "home_points": 72,
+   "away_points": 70,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
@@ -46,16 +56,6 @@
    "away": "Prairie View A&M",
    "home_points": 120,
    "away_points": 70,
-   "date": "2026-12-30T01:00:00.000Z",
-   "note": "SWAC basketball",
-   "sport": "basketball",
-   "completed": true
-  },
-  {
-   "home": "Vanderbilt",
-   "away": "Alcorn State",
-   "home_points": 106,
-   "away_points": 71,
    "date": "2026-12-30T01:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
@@ -124,16 +124,6 @@
  ],
  "upcoming": [
   {
-   "home": "Howard",
-   "away": "Bowie State",
-   "home_points": 0,
-   "away_points": 0,
-   "date": "2026-12-31T18:00:00.000Z",
-   "note": "MEAC basketball",
-   "sport": "basketball",
-   "completed": false
-  },
-  {
    "home": "Norfolk State",
    "away": "North Carolina Central",
    "home_points": 0,
@@ -194,8 +184,8 @@
    "completed": false
   },
   {
-   "home": "Texas Southern",
-   "away": "Southern",
+   "home": "Alabama A&M",
+   "away": "Arkansas-Pine Bluff",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T22:00:00.000Z",
@@ -204,8 +194,8 @@
    "completed": false
   },
   {
-   "home": "Alabama A&M",
-   "away": "Arkansas-Pine Bluff",
+   "home": "Texas Southern",
+   "away": "Southern",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T22:00:00.000Z",
@@ -220,6 +210,16 @@
    "away_points": 0,
    "date": "2027-01-02T22:00:00.000Z",
    "note": "MEAC basketball",
+   "sport": "basketball",
+   "completed": false
+  },
+  {
+   "home": "Prairie View A&M",
+   "away": "Grambling",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2027-01-02T22:30:00.000Z",
+   "note": "SWAC basketball",
    "sport": "basketball",
    "completed": false
   }
