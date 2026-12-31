@@ -1,6 +1,30 @@
 {
- "generated_at": "2026-12-31T09:43:53.049986+00:00",
+ "generated_at": "2026-12-31T17:43:46.682055+00:00",
  "items": [
+  {
+   "title": "SWAC Basketball Opener Highlights TSU Centennial Weekend Saturday Afternoon",
+   "link": "https://tsusports.com/news/2026/12/31/mens-basketball-swac-basketball-opener-highlights-tsu-centennial-weekend-saturday-afternoon.aspx",
+   "source": "Texas Southern",
+   "image": "https://tsusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/GAME_TICKETS10241.png",
+   "ts": 1798729200.0,
+   "when": "Dec 31, 03:00 PM UTC"
+  },
+  {
+   "title": "Game 16: Maryland Eastern Shore",
+   "link": "https://morganstatebears.com/news/2026/12/31/mens-basketball-game-16-maryland-eastern-shore.aspx",
+   "source": "Morgan State",
+   "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/worrelllay.jpg",
+   "ts": 1798725600.0,
+   "when": "Dec 31, 02:00 PM UTC"
+  },
+  {
+   "title": "Spartans Open MEAC Play Saturday Against N.C. Central",
+   "link": "https://nsuspartans.com/news/2026/12/31/spartans-open-meac-play-saturday-against-n-c-central.aspx",
+   "source": "Norfolk State",
+   "image": "https://nsuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/IMG_1683.JPG",
+   "ts": 1798723440.0,
+   "when": "Dec 31, 01:24 PM UTC"
+  },
   {
    "title": "Rattlers Hit Century Mark Defeating Ft. Lauderdale, 104-24",
    "link": "https://famuathletics.com/news/2026/12/30/womens-basketball-rattlers-hit-century-mark-defeating-ft-lauderdale-104-24.aspx",
@@ -168,30 +192,6 @@
    "image": "https://www.scsuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/DSC_7290.jpg",
    "ts": 1798564560.0,
    "when": "Dec 29, 05:16 PM UTC"
-  },
-  {
-   "title": "MEAC Network, ESPN and BET to Broadcast Conference\u2019s 2027 Slate of Basketball Games",
-   "link": "http://meacsports.com/news/2026/12/29/womens-basketball-meac-network-espn-and-bet-to-stream-conferences-2027-slate-of-basketball-games.aspx",
-   "source": "MEAC",
-   "image": "https://meacsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/broadcast_release_website_header_.png",
-   "ts": 1798547612.0,
-   "when": "Dec 29, 12:33 PM UTC"
-  },
-  {
-   "title": "Hurricanes Too Much for Wildcats",
-   "link": "https://bcuathletics.com/news/2026/12/28/womens-basketball-hurricanes-too-much-for-wildcats.aspx",
-   "source": "Bethune-Cookman",
-   "image": "https://bcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/IMG_0777.jpeg",
-   "ts": 1798513620.0,
-   "when": "Dec 29, 03:07 AM UTC"
-  },
-  {
-   "title": "Tigers fall to No. 17 Ole Miss closing out non-conference schedule, face Alcorn State on Saturday",
-   "link": "https://gojsutigers.com/news/2026/12/28/mens-basketball-tigers-fall-to-no-17-ole-miss-closing-out-non-conference-schedule-face-alcorn-state-on-saturday.aspx",
-   "source": "Jackson State",
-   "image": "https://gojsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/WILLIAMS_OLEMISS.png",
-   "ts": 1798509960.0,
-   "when": "Dec 29, 02:06 AM UTC"
   }
  ]
 }
