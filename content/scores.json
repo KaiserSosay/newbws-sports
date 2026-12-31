@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:34:40.609323+00:00",
+ "generated_at": "2026-12-31T09:43:18.227237+00:00",
  "results": [
   {
    "home": "Alabama A&M",
@@ -12,20 +12,20 @@
    "completed": true
   },
   {
-   "home": "Florida A&M",
-   "away": "Thomas (GA)",
-   "home_points": 74,
-   "away_points": 84,
+   "home": "Alabama State",
+   "away": "Talladega",
+   "home_points": 72,
+   "away_points": 70,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
    "completed": true
   },
   {
-   "home": "Alabama State",
-   "away": "Talladega",
-   "home_points": 72,
-   "away_points": 70,
+   "home": "Florida A&M",
+   "away": "Thomas (GA)",
+   "home_points": 74,
+   "away_points": 84,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
@@ -42,20 +42,20 @@
    "completed": true
   },
   {
-   "home": "Vanderbilt",
-   "away": "Alcorn State",
-   "home_points": 106,
-   "away_points": 71,
+   "home": "Texas A&M",
+   "away": "Prairie View A&M",
+   "home_points": 120,
+   "away_points": 70,
    "date": "2026-12-30T01:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
    "completed": true
   },
   {
-   "home": "Texas A&M",
-   "away": "Prairie View A&M",
-   "home_points": 120,
-   "away_points": 70,
+   "home": "Vanderbilt",
+   "away": "Alcorn State",
+   "home_points": 106,
+   "away_points": 71,
    "date": "2026-12-30T01:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
@@ -112,10 +112,10 @@
    "completed": true
   },
   {
-   "home": "Alabama State",
-   "away": "Prairie View A&M",
-   "home_points": 10,
-   "away_points": 45,
+   "home": "Texas Southern",
+   "away": "Arkansas-Pine Bluff",
+   "home_points": 17,
+   "away_points": 42,
    "date": "2026-11-21T20:00:00.000Z",
    "note": "SWAC football",
    "sport": "football",
