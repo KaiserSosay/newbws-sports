@@ -1,6 +1,14 @@
 {
- "generated_at": "2026-12-31T23:46:42.158820+00:00",
+ "generated_at": "2027-01-01T00:19:10.395600+00:00",
  "items": [
+  {
+   "title": "Taylor Leads Men\u2019s Basketball in Home Win Over Bowie State",
+   "link": "https://hubison.com/news/2026/12/31/mens-basketball-taylor-leads-mens-basketball-in-home-win-over-bowie-state.aspx",
+   "source": "Howard",
+   "image": "https://hubison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/MEAC_20261123_0029_XqngQ.JPG",
+   "ts": 1798761480.0,
+   "when": "Dec 31, 11:58 PM UTC"
+  },
   {
    "title": "Kamryn Grant Grabs Another SWAC Award",
    "link": "https://famuathletics.com/news/2026/12/31/womens-basketball-kamryn-grant-grabs-another-swac-award.aspx",
@@ -184,14 +192,6 @@
    "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/PettigrewAuburn.jpg",
    "ts": 1798599600.0,
    "when": "Dec 30, 03:00 AM UTC"
-  },
-  {
-   "title": "4 Score In Double Figures As Women's Basketball Wins Non-Conference Finale",
-   "link": "https://tsusports.com/news/2026/12/29/4-score-in-double-figures-as-womens-basketball-wins-non-conference-finale.aspx",
-   "source": "Texas Southern",
-   "image": "https://tsusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DRW_4842.JPG",
-   "ts": 1798599540.0,
-   "when": "Dec 30, 02:59 AM UTC"
   }
  ]
 }
