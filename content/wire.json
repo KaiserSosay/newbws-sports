@@ -1,6 +1,38 @@
 {
- "generated_at": "2027-01-01T13:43:43.479100+00:00",
+ "generated_at": "2027-01-01T16:03:59.544969+00:00",
  "items": [
+  {
+   "title": "Bulldogs Open MEAC Play on the Road at Howard",
+   "link": "https://scsuathletics.com/news/2027/1/1/mens-basketball-bulldogs-open-meac-play-on-the-road-at-howard.aspx",
+   "source": "South Carolina State",
+   "image": "https://www.scsuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/DSC_8229.jpg",
+   "ts": 1798817580.0,
+   "when": "Jan 01, 03:33 PM UTC"
+  },
+  {
+   "title": "Women\u2019s Basketball Open MEAC Play on the Road at Howard",
+   "link": "https://scsuathletics.com/news/2027/1/1/womens-basketball-womens-basketball-open-meac-play-on-the-road-at-howard.aspx",
+   "source": "South Carolina State",
+   "image": "https://www.scsuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/SC_State_Women_s_Basketball__Up_Next.png",
+   "ts": 1798815840.0,
+   "when": "Jan 01, 03:04 PM UTC"
+  },
+  {
+   "title": "Jackson State releases full 2027 football schedule",
+   "link": "https://gojsutigers.com/news/2027/1/1/football-jackson-state-releases-full-2027-football-schedule.aspx",
+   "source": "Jackson State",
+   "image": "https://gojsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/JSU_FB_SCHEDULE.png",
+   "ts": 1798815600.0,
+   "when": "Jan 01, 03:00 PM UTC"
+  },
+  {
+   "title": "Women\u2019s Basketball Takes On South Carolina State in MEAC Opener",
+   "link": "https://hubison.com/news/2027/1/1/womens-basketball-womens-basketball-takes-on-south-carolina-state-in-meac-opener.aspx",
+   "source": "Howard",
+   "image": "https://hubison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/MEAC_20261118_0207_Jwx4A.JPG",
+   "ts": 1798811880.0,
+   "when": "Jan 01, 01:58 PM UTC"
+  },
   {
    "title": "Jackson State opens up conference play on Saturday at Alcorn State",
    "link": "https://gojsutigers.com/news/2026/12/31/mens-basketball-jackson-state-opens-up-conference-play-on-saturday-at-alcorn-state.aspx",
@@ -160,38 +192,6 @@
    "image": "https://www.scsuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/DSC_8192.jpg",
    "ts": 1798618620.0,
    "when": "Dec 30, 08:17 AM UTC"
-  },
-  {
-   "title": "Norfolk State Men's Basketball Falls to No. 24/25 Tennessee to Conclude Non-Conference Play",
-   "link": "https://nsuspartans.com/news/2026/12/29/mens-basketball-norfolk-state-falls-to-no-24-25-tennessee-to-conclude-non-conference-play.aspx",
-   "source": "Norfolk State",
-   "image": "https://nsuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/Justin_Jones.png",
-   "ts": 1798605180.0,
-   "when": "Dec 30, 04:33 AM UTC"
-  },
-  {
-   "title": "Four Braves Score in Double Figures in Loss to Vanderbilt",
-   "link": "https://alcornsports.com/news/2026/12/29/mens-basketball-four-braves-score-in-double-figures-in-loss-to-vanderbilt.aspx",
-   "source": "Alcorn State",
-   "image": "https://alcornsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/image0-58.jpeg",
-   "ts": 1798601520.0,
-   "when": "Dec 30, 03:32 AM UTC"
-  },
-  {
-   "title": "Eley scores 34 points in Prairie View A&M's loss to Texas A&M to close out non-conference play",
-   "link": "https://pvpanthers.com/news/2026/12/29/mens-basketball-eley-scores-34-points-in-prairie-view-ams-120-70-loss-to-texas-am.aspx",
-   "source": "Prairie View A&M",
-   "image": "https://pvpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/CNR72895__1_.jpg",
-   "ts": 1798601100.0,
-   "when": "Dec 30, 03:25 AM UTC"
-  },
-  {
-   "title": "Tigers Win 2nd Straight After Second Half Push Over Texas A&M-San Antonio",
-   "link": "https://tsusports.com/news/2026/12/29/mens-basketball-tigers-win-2nd-straight-with-second-half-push-over-texas-am-san-antonio.aspx",
-   "source": "Texas Southern",
-   "image": "https://tsusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/124-FSM04532.jpg",
-   "ts": 1798599720.0,
-   "when": "Dec 30, 03:02 AM UTC"
   }
  ]
 }

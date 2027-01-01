@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:43:15.098929+00:00",
+ "generated_at": "2027-01-01T16:03:49.336311+00:00",
  "results": [
   {
    "home": "Howard",
@@ -22,20 +22,20 @@
    "completed": true
   },
   {
-   "home": "Alabama State",
-   "away": "Talladega",
-   "home_points": 72,
-   "away_points": 70,
+   "home": "Florida A&M",
+   "away": "Thomas (GA)",
+   "home_points": 74,
+   "away_points": 84,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
    "completed": true
   },
   {
-   "home": "Florida A&M",
-   "away": "Thomas (GA)",
-   "home_points": 74,
-   "away_points": 84,
+   "home": "Alabama State",
+   "away": "Talladega",
+   "home_points": 72,
+   "away_points": 70,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
