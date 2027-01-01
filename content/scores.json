@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:03:49.336311+00:00",
+ "generated_at": "2027-01-01T22:21:16.827686+00:00",
  "results": [
   {
    "home": "Howard",
@@ -184,8 +184,8 @@
    "completed": false
   },
   {
-   "home": "Alabama A&M",
-   "away": "Arkansas-Pine Bluff",
+   "home": "Texas Southern",
+   "away": "Southern",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T22:00:00.000Z",
@@ -194,8 +194,8 @@
    "completed": false
   },
   {
-   "home": "Texas Southern",
-   "away": "Southern",
+   "home": "Alabama A&M",
+   "away": "Arkansas-Pine Bluff",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T22:00:00.000Z",
