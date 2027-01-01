@@ -1,6 +1,14 @@
 {
- "generated_at": "2027-01-01T00:19:10.395600+00:00",
+ "generated_at": "2027-01-01T07:22:55.078020+00:00",
  "items": [
+  {
+   "title": "Jackson State opens up conference play on Saturday at Alcorn State",
+   "link": "https://gojsutigers.com/news/2026/12/31/mens-basketball-jackson-state-opens-up-conference-play-on-saturday-at-alcorn-state.aspx",
+   "source": "Jackson State",
+   "image": "https://gojsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/WILLIAMS_OU.png",
+   "ts": 1798765860.0,
+   "when": "Jan 01, 01:11 AM UTC"
+  },
   {
    "title": "Taylor Leads Men\u2019s Basketball in Home Win Over Bowie State",
    "link": "https://hubison.com/news/2026/12/31/mens-basketball-taylor-leads-mens-basketball-in-home-win-over-bowie-state.aspx",
@@ -184,14 +192,6 @@
    "image": "https://tsusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/124-FSM04532.jpg",
    "ts": 1798599720.0,
    "when": "Dec 30, 03:02 AM UTC"
-  },
-  {
-   "title": "Auburn's Early Surge Propels Tigers Past Morgan State, 109-56",
-   "link": "https://morganstatebears.com/news/2026/12/29/mens-basketball-auburns-early-surge-propels-tigers-past-morgan-state-109-56.aspx",
-   "source": "Morgan State",
-   "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/PettigrewAuburn.jpg",
-   "ts": 1798599600.0,
-   "when": "Dec 30, 03:00 AM UTC"
   }
  ]
 }
