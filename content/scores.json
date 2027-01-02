@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:06:12.561575+00:00",
+ "generated_at": "2027-01-02T16:57:42.317303+00:00",
  "results": [
   {
    "home": "Howard",
@@ -22,20 +22,20 @@
    "completed": true
   },
   {
-   "home": "Alabama State",
-   "away": "Talladega",
-   "home_points": 72,
-   "away_points": 70,
+   "home": "Florida A&M",
+   "away": "Thomas (GA)",
+   "home_points": 74,
+   "away_points": 84,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
    "completed": true
   },
   {
-   "home": "Florida A&M",
-   "away": "Thomas (GA)",
-   "home_points": 74,
-   "away_points": 84,
+   "home": "Alabama State",
+   "away": "Talladega",
+   "home_points": 72,
+   "away_points": 70,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
@@ -144,8 +144,8 @@
    "completed": false
   },
   {
-   "home": "Alcorn State",
-   "away": "Jackson State",
+   "home": "Alabama State",
+   "away": "Mississippi Valley State",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T21:00:00.000Z",
@@ -154,8 +154,8 @@
    "completed": false
   },
   {
-   "home": "Alabama State",
-   "away": "Mississippi Valley State",
+   "home": "Alcorn State",
+   "away": "Jackson State",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T21:00:00.000Z",
@@ -174,16 +174,6 @@
    "completed": false
   },
   {
-   "home": "Howard",
-   "away": "South Carolina State",
-   "home_points": 0,
-   "away_points": 0,
-   "date": "2027-01-02T21:30:00.000Z",
-   "note": "MEAC basketball",
-   "sport": "basketball",
-   "completed": false
-  },
-  {
    "home": "Coppin State",
    "away": "Delaware State",
    "home_points": 0,
@@ -194,8 +184,18 @@
    "completed": false
   },
   {
-   "home": "Texas Southern",
-   "away": "Southern",
+   "home": "Howard",
+   "away": "South Carolina State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2027-01-02T21:30:00.000Z",
+   "note": "MEAC basketball",
+   "sport": "basketball",
+   "completed": false
+  },
+  {
+   "home": "Alabama A&M",
+   "away": "Arkansas-Pine Bluff",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T22:00:00.000Z",
@@ -204,8 +204,8 @@
    "completed": false
   },
   {
-   "home": "Alabama A&M",
-   "away": "Arkansas-Pine Bluff",
+   "home": "Texas Southern",
+   "away": "Southern",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T22:00:00.000Z",

@@ -1,6 +1,14 @@
 {
- "generated_at": "2027-01-02T11:52:44.376096+00:00",
+ "generated_at": "2027-01-02T16:57:52.449742+00:00",
  "items": [
+  {
+   "title": "Southern Opens SWAC Title Defense With Road Test Against Texas Southern",
+   "link": "https://gojagsports.com/news/2027/1/2/womens-basketball-southern-opens-swac-title-defense-with-road-test-against-texas-southern.aspx",
+   "source": "Southern",
+   "image": "https://gojagsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/3/13/SU_WBB_in_Semifinal.JPEG",
+   "ts": 1798906500.0,
+   "when": "Jan 02, 04:15 PM UTC"
+  },
   {
    "title": "Old Foes Open SWAC Season in Tallahassee",
    "link": "https://famuathletics.com/news/2027/1/1/mens-basketball-old-foes-open-swac-season-in-tallahassee.aspx",
@@ -184,14 +192,6 @@
    "image": "https://tsusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/GAME_TICKETS10241.png",
    "ts": 1798729200.0,
    "when": "Dec 31, 03:00 PM UTC"
-  },
-  {
-   "title": "Game 16: Maryland Eastern Shore",
-   "link": "https://morganstatebears.com/news/2026/12/31/mens-basketball-game-16-maryland-eastern-shore.aspx",
-   "source": "Morgan State",
-   "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/worrelllay.jpg",
-   "ts": 1798725600.0,
-   "when": "Dec 31, 02:00 PM UTC"
   }
  ]
 }
