@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:55:39.929664+00:00",
+ "generated_at": "2027-01-02T10:06:12.561575+00:00",
  "results": [
   {
    "home": "Howard",
@@ -22,20 +22,20 @@
    "completed": true
   },
   {
-   "home": "Florida A&M",
-   "away": "Thomas (GA)",
-   "home_points": 74,
-   "away_points": 84,
+   "home": "Alabama State",
+   "away": "Talladega",
+   "home_points": 72,
+   "away_points": 70,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
    "completed": true
   },
   {
-   "home": "Alabama State",
-   "away": "Talladega",
-   "home_points": 72,
-   "away_points": 70,
+   "home": "Florida A&M",
+   "away": "Thomas (GA)",
+   "home_points": 74,
+   "away_points": 84,
    "date": "2026-12-31T00:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
@@ -52,10 +52,10 @@
    "completed": true
   },
   {
-   "home": "Texas A&M",
-   "away": "Prairie View A&M",
-   "home_points": 120,
-   "away_points": 70,
+   "home": "Vanderbilt",
+   "away": "Alcorn State",
+   "home_points": 106,
+   "away_points": 71,
    "date": "2026-12-30T01:00:00.000Z",
    "note": "SWAC basketball",
    "sport": "basketball",
@@ -134,16 +134,6 @@
    "completed": false
   },
   {
-   "home": "Alabama State",
-   "away": "Mississippi Valley State",
-   "home_points": 0,
-   "away_points": 0,
-   "date": "2027-01-02T20:00:00.000Z",
-   "note": "SWAC basketball",
-   "sport": "basketball",
-   "completed": false
-  },
-  {
    "home": "Florida A&M",
    "away": "Bethune-Cookman",
    "home_points": 0,
@@ -156,6 +146,16 @@
   {
    "home": "Alcorn State",
    "away": "Jackson State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2027-01-02T21:00:00.000Z",
+   "note": "SWAC basketball",
+   "sport": "basketball",
+   "completed": false
+  },
+  {
+   "home": "Alabama State",
+   "away": "Mississippi Valley State",
    "home_points": 0,
    "away_points": 0,
    "date": "2027-01-02T21:00:00.000Z",
@@ -184,6 +184,16 @@
    "completed": false
   },
   {
+   "home": "Coppin State",
+   "away": "Delaware State",
+   "home_points": 0,
+   "away_points": 0,
+   "date": "2027-01-02T21:30:00.000Z",
+   "note": "MEAC basketball",
+   "sport": "basketball",
+   "completed": false
+  },
+  {
    "home": "Texas Southern",
    "away": "Southern",
    "home_points": 0,
@@ -200,16 +210,6 @@
    "away_points": 0,
    "date": "2027-01-02T22:00:00.000Z",
    "note": "SWAC basketball",
-   "sport": "basketball",
-   "completed": false
-  },
-  {
-   "home": "Coppin State",
-   "away": "Delaware State",
-   "home_points": 0,
-   "away_points": 0,
-   "date": "2027-01-02T22:00:00.000Z",
-   "note": "MEAC basketball",
    "sport": "basketball",
    "completed": false
   },
