@@ -1,6 +1,38 @@
 {
- "generated_at": "2027-01-01T22:21:28.937660+00:00",
+ "generated_at": "2027-01-02T02:55:53.012837+00:00",
  "items": [
+  {
+   "title": "Old Foes Open SWAC Season in Tallahassee",
+   "link": "https://famuathletics.com/news/2027/1/1/mens-basketball-old-foes-open-swac-season-in-tallahassee.aspx",
+   "source": "Florida A&M",
+   "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/Charlie_Ward_Huddle.jpg",
+   "ts": 1798855200.0,
+   "when": "Jan 02, 02:00 AM UTC"
+  },
+  {
+   "title": "FAMU Opens SWAC Slate with In-State Foe",
+   "link": "https://famuathletics.com/news/2027/1/1/womens-basketball-famu-opens-swac-slate-with-in-state-foe.aspx",
+   "source": "Florida A&M",
+   "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/Kristen_Johnson_Dribble_Court.jpg",
+   "ts": 1798848060.0,
+   "when": "Jan 02, 12:01 AM UTC"
+  },
+  {
+   "title": "Bethune-Cookman Opens Conference Play at Florida A&M",
+   "link": "https://bcuathletics.com/news/2027/1/1/mens-basketball-bethune-cookman-opens-conference-play-at-florida-am.aspx",
+   "source": "Bethune-Cookman",
+   "image": "https://bcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/EF_Red___Black_Game_2_261104-3433.jpg",
+   "ts": 1798846560.0,
+   "when": "Jan 01, 11:36 PM UTC"
+  },
+  {
+   "title": "Cats Head to Tallahassee for SWAC Opener",
+   "link": "https://bcuathletics.com/news/2027/1/1/womens-basketball-cats-head-to-tallahassee-for-swac-opener.aspx",
+   "source": "Bethune-Cookman",
+   "image": "https://bcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/RTG20261220-0261.jpg",
+   "ts": 1798843980.0,
+   "when": "Jan 01, 10:53 PM UTC"
+  },
   {
    "title": "Eagles Visit Norfolk State in MEAC Opener",
    "link": "https://nccueaglepride.com/news/2027/1/1/womens-basketball-eagles-visit-norfolk-state-in-meac-opener.aspx",
@@ -160,38 +192,6 @@
    "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/worrelllay.jpg",
    "ts": 1798725600.0,
    "when": "Dec 31, 02:00 PM UTC"
-  },
-  {
-   "title": "Spartans Open MEAC Play Saturday Against N.C. Central",
-   "link": "https://nsuspartans.com/news/2026/12/31/spartans-open-meac-play-saturday-against-n-c-central.aspx",
-   "source": "Norfolk State",
-   "image": "https://nsuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/IMG_1683.JPG",
-   "ts": 1798723440.0,
-   "when": "Dec 31, 01:24 PM UTC"
-  },
-  {
-   "title": "Rattlers Hit Century Mark Defeating Ft. Lauderdale, 104-24",
-   "link": "https://famuathletics.com/news/2026/12/30/womens-basketball-rattlers-hit-century-mark-defeating-ft-lauderdale-104-24.aspx",
-   "source": "Florida A&M",
-   "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/2/27/DSC06525-2.JPG",
-   "ts": 1798688460.0,
-   "when": "Dec 31, 03:41 AM UTC"
-  },
-  {
-   "title": "Another Big Night for Daisean Williford",
-   "link": "https://famuathletics.com/news/2026/12/30/mens-basketball-another-big-night-for-daisean-williford.aspx",
-   "source": "Florida A&M",
-   "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/Williford_Thomas_2026.jpg",
-   "ts": 1798686540.0,
-   "when": "Dec 31, 03:09 AM UTC"
-  },
-  {
-   "title": "Brown's Late Free Throws Lift Alabama State Past Talladega, 72-70",
-   "link": "https://bamastatesports.com/news/2026/12/30/mens-basketball-browns-late-free-throws-lift-alabama-state-past-talladega-72-70.aspx",
-   "source": "Alabama State",
-   "image": "https://bamastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/15_Amaree_Brown-TC.jpg",
-   "ts": 1798683660.0,
-   "when": "Dec 31, 02:21 AM UTC"
   }
  ]
 }
